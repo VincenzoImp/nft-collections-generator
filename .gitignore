@@ -1,0 +1,11 @@
+
+# generated outputs / weights / datasets (regenerable, kept out of VCS)
+models/
+*.pth
+*.pt
+*.ckpt
+*.png
+*.zip
+*.tar.gz
+*.csv
+*.pkl
